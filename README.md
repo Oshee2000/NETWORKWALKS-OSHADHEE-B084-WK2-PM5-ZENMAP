@@ -136,7 +136,7 @@ The identified LAN subnet was entered into the Zenmap Target field.
 
 The Ping Scan profile was selected, and the scan was initiated.
 
-**Target:** [Your LAN Subnet]
+**Target:** 192.168.1.0/24
 
 **Scan Profile:** Ping Scan
 
@@ -144,13 +144,13 @@ The Ping Scan profile was selected, and the scan was initiated.
 
 | No. | IP Address |
 |---|---|
-| 1 | [IP Address] |
-| 2 | [IP Address] |
-| 3 | [IP Address] |
+| 1 | 192.168.1.1 |
+| 2 | 192.168.1.2 |
+| 3 | 192.168.1.3 |
 
 **Evidence:**
 
-![Zenmap Live Host Discovery](screenshots/task3-live-hosts.png)
+<img width="1920" height="1080" alt="Live Hosts" src="https://github.com/user-attachments/assets/d2e04394-e0c2-47e2-b4fe-e9cefdb68126" />
 
 ---
 
@@ -160,13 +160,13 @@ The Ping Scan profile was selected, and the scan was initiated.
 
 The number of live hosts was identified from the Zenmap scan results.
 
-**Total Live Hosts Discovered:** [Number of Hosts]
+**Total Live Hosts Discovered:** 3
 
 This count includes the computer used to perform the scan, if it was detected.
 
 **Evidence:**
 
-![Number of Live Hosts](screenshots/task4-host-count.png)
+<img width="1920" height="1080" alt="Live Hosts" src="https://github.com/user-attachments/assets/2484af3d-0ff4-477a-8e5b-1d10be741694" />
 
 ---
 
@@ -180,13 +180,9 @@ The IP addresses were obtained from the Zenmap Hosts list and scan output.
 
 | No. | IP Address |
 |---|---|
-| 1 | [IP Address] |
-| 2 | [IP Address] |
-| 3 | [IP Address] |
-
-**Evidence:**
-
-![Live Host IP Addresses](screenshots/task5-ip-addresses.png)
+| 1 | 192.168.1.1 |
+| 2 | 192.168.1.2 |
+| 3 | 192.168.1.3 |
 
 ---
 
@@ -206,13 +202,9 @@ ipconfig /all
 
 | No. | IP Address | MAC Address |
 |---|---|---|
-| 1 | [IP Address] | [MAC Address] |
-| 2 | [IP Address] | [MAC Address] |
-| 3 | [IP Address] | [MAC Address] |
-
-**Evidence:**
-
-![MAC Addresses](screenshots/task6-mac-addresses.png)
+| 1 | 192.168.1.1 | 54:37:BB:59:47:40
+| 2 | 192.168.1.2 | 
+| 3 | 192.168.1.3 | 46:FO:EA:51:49:10
 
 ---
 
@@ -228,13 +220,12 @@ The Save Graphic option was selected, and PDF was chosen as the output format.
 
 The topology diagram was saved as a PDF file.
 
-**Output File:** `network-topology.pdf`
+**Output File:** `[Topology1.pdf](https://github.com/user-attachments/files/35826414/Topology1.pdf)
+`
 
 **Network Topology:**
 
-![Network Topology](screenshots/task7-topology.png)
-
-[View Network Topology PDF](network-topology.pdf)
+<img width="1920" height="1080" alt="Topology" src="https://github.com/user-attachments/assets/cb48958c-db30-4a61-abdc-bbc0b6249fd4" />
 
 ---
 
@@ -246,11 +237,11 @@ The results of the network scan were reviewed to understand the devices identifi
 
 | Field | Result |
 |---|---|
-| LAN Subnet | [Your LAN Subnet] |
-| Total Live Hosts | [Number of Hosts] |
-| IP Addresses Identified | [Number of IP Addresses] |
-| MAC Addresses Identified | [Number of MAC Addresses] |
-| Network Topology Generated | [Yes / No] |
+| LAN Subnet | 192.168.1.0 |
+| Total Live Hosts | 3 |
+| IP Addresses Identified | 3 |
+| MAC Addresses Identified | 2 |
+| Network Topology Generated | Yes |
 
 ### 6.2 Network Observations
 
