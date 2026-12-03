@@ -9,9 +9,9 @@ Zenmap Scanning
 |---|---|
 | Project Module | W2-PM5 |
 | Project Name | Network Scanning with Zenmap |
-| Student Name | [Your Name] |
-| Student ID / Batch | [Your Student ID / Batch] |
-| Date | [Date of Completion] |
+| Student Name | Oshadhee Anupama Thalagoda |
+| Student ID / Batch | NW-084-252 / B084 |
+| Date | 02/12/2026 |
 | Operating System | Windows |
 | Tools Used | Zenmap, Nmap, Windows CMD |
 
@@ -98,12 +98,7 @@ The installation file was executed, and the installation process was completed b
 After installation, Zenmap was opened to confirm that it was functioning correctly.
 
 **Result:**
-
-[Describe the installation result.]
-
-**Evidence:**
-
-![Zenmap Installation](screenshots/task1-installation.png)
+The installation was successful.<img width="1920" height="1080" alt="Installed" src="https://github.com/user-attachments/assets/71a7e46f-7b7f-439f-9e2a-53294edfad93" />
 
 ---
 
@@ -123,13 +118,13 @@ The network configuration information was examined to identify the IPv4 address 
 
 | Field | Value |
 |---|---|
-| Local IPv4 Address | [Your IPv4 Address] |
-| Subnet Mask | [Your Subnet Mask] |
-| LAN Subnet | [Your LAN Subnet] |
+| Local IPv4 Address | 192.168.1.2 |
+| Subnet Mask | 255.255.255.0 |
+| LAN Subnet | 192.168.1.0 |
 
 **Evidence:**
 
-![Local IP Configuration](screenshots/task2-ip-configuration.png)
+<img width="1021" height="645" alt="Local IP Configure" src="https://github.com/user-attachments/assets/d8c9a049-4ec4-4674-83dd-cfcfaf128e66" />
 
 ---
 
