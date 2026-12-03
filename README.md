@@ -73,11 +73,11 @@ Windows CMD was used to identify the local IP address, subnet mask, and MAC addr
 | Field | Details |
 |---|---|
 | Operating System | Windows |
-| Local IP Address | [Your Local IP Address] |
-| Subnet Mask | [Your Subnet Mask] |
-| LAN Subnet | [Your LAN Subnet] |
+| Local IP Address | 192.168.1.2 |
+| Subnet Mask | 255.255.255.0 |
+| LAN Subnet | 192.168.1.0 |
 | Scan Profile | Ping Scan |
-| Scan Target | [Your LAN Subnet] |
+| Scan Target | 192.168.1.2 |
 
 ---
 
