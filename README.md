@@ -1,5 +1,3 @@
-# NETWORKWALKSOSHADHEE-B084-WK2-PM5-ZENMAP
-Zenmap Scanning
 # NETWORK SCANNING REPORT
 ## W2-PM5 | Network Scanning with Zenmap
 
