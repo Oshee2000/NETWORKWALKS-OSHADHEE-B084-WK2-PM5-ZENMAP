@@ -281,37 +281,7 @@ It also highlighted the importance of maintaining an accurate network inventory 
 
 ## 9. Evidence Collected
 
-The following evidence was collected during the project:
-
-| Evidence | Description |
-|---|---|
-| Task 1 Screenshot | Zenmap installation and interface |
-| Task 2 Screenshot | Local IP address and subnet information |
-| Task 3 Screenshot | Ping Scan results |
-| Task 4 Screenshot | Number of live hosts |
-| Task 5 Screenshot | IP addresses of live hosts |
-| Task 6 Screenshot | MAC addresses of live hosts |
-| Task 7 Screenshot | Network topology view |
-| Network Topology PDF | Exported Zenmap topology diagram |
-
-### Repository Structure
-
-```text
-W2-PM5-Zenmap-Network-Scanning/
-│
-├── README.md
-│
-├── screenshots/
-│   ├── task1-installation.png
-│   ├── task2-ip-configuration.png
-│   ├── task3-live-hosts.png
-│   ├── task4-host-count.png
-│   ├── task5-ip-addresses.png
-│   ├── task6-mac-addresses.png
-│   └── task7-topology.png
-│
-└── network-topology.pdf
-```
+All the evidence are attached here.
 
 ---
 
